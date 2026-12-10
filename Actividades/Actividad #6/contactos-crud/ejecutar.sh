@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila y ejecuta la aplicación (Linux / macOS). Requiere JDK 11 o superior.
+
 set -e
 cd "$(dirname "$0")"
 mkdir -p out

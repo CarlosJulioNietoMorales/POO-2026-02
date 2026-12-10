@@ -1,5 +1,5 @@
 @echo off
-REM Compila y ejecuta la aplicacion (Windows). Requiere JDK 11 o superior.
+REM
 cd /d "%~dp0"
 if not exist out mkdir out
 dir /s /b src\*.java > sources.txt
